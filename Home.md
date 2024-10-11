@@ -1,17 +1,14 @@
-✔️ 로그인 화면
-
 <details>
   <summary>
-     ### 로그인 화면
+     ✔️ 로그인 화면
   </summary>
 
   ![image](https://github.com/user-attachments/assets/5cdd300a-babf-431d-838a-6aa55be819c9)
 </details>
 
-✔️ 회원가입 화면
 <details>
   <summary>
-     ### 회원가입 화면
+     ✔️ 회원가입 화면
   </summary>
 
   ![image](![image](https://github.com/user-attachments/assets/11986c1a-e3ea-4b0a-b99e-0577d61ffaae)
